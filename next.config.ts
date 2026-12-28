@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
     agentFeedback: true,
   },
   cacheComponents: true,
+  images: {
+    remotePatterns: [new URL("https://picsum.photos/300/300")],
+  },
   partialPrefetching: true,
   turbopack: {
     rules: {
