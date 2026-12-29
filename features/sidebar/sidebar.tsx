@@ -21,7 +21,7 @@ const links = [
 
 export function AppSidebar() {
   return (
-    <Sidebar>
+    <Sidebar className="border-neutral-200	dark:border-neutral-700">
       <SidebarHeader className="px-4">
         <h1>DevMark</h1>
       </SidebarHeader>
@@ -30,7 +30,7 @@ export function AppSidebar() {
           <SidebarGroupContent>
             <SidebarMenu>
               <SidebarMenuItem>
-                <SidebarMenuButton className="flex justify-between cursor-pointer hover:bg-stone-200">
+                <SidebarMenuButton className="flex justify-between cursor-pointer hover:bg-stone-200	dark:hover:bg-neutral-700 text-neutral-900	dark:text-neutral-100">
                   <span>All links</span>
                   <span>5</span>
                 </SidebarMenuButton>
@@ -44,7 +44,7 @@ export function AppSidebar() {
             <SidebarMenu>
               {links.map((link) => (
                 <SidebarMenuItem key={link.id}>
-                  <SidebarMenuButton className="flex justify-between cursor-pointer hover:bg-stone-200">
+                  <SidebarMenuButton className="flex justify-between cursor-pointer hover:bg-stone-200	dark:hover:bg-neutral-700 text-neutral-900	dark:text-neutral-100">
                     <span># {link.name}</span>
                     <span>10</span>
                   </SidebarMenuButton>

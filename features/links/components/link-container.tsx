@@ -272,10 +272,10 @@ const links = [
 
 export default function LinkContainer() {
   return (
-    <ul className="flex gap-3 px-10 py-5 flex-col">
+    <ul className="flex gap-3 px-10 py-5 flex-col bg-neutral-100 dark:bg-neutral-900">
       {links.map((link) => (
         <li key={link.id.toString()}>
-          <Card className="relative p-0 flex-row w-full">
+          <Card className="relative p-0 flex-row w-full bg-white	dark:bg-neutral-800 border-neutral-200	dark:border-neutral-700 hover:bg-neutral-200	dark:hover:bg-neutral-700 transition-colors duration-300">
             {link.photo ? (
               <Image
                 src={link.photo}
