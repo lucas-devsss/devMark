@@ -28,25 +28,30 @@ export function CreateLinkForm() {
         />
         <DialogContent className="sm:max-w-sm">
           <DialogHeader>
-            <DialogTitle>Edit profile</DialogTitle>
+            <DialogTitle className={"text-xl"}>Add your link</DialogTitle>
             <DialogDescription>
-              Make changes to your profile here. Click save when you&apos;re
-              done.
+              Paste the URL of the page you want to save.
             </DialogDescription>
           </DialogHeader>
           <FieldGroup>
             <Field>
-              <Label htmlFor="name-1">Name</Label>
-              <Input id="name-1" name="name" defaultValue="Pedro Duarte" />
-            </Field>
-            <Field>
-              <Label htmlFor="username-1">Username</Label>
-              <Input id="username-1" name="username" defaultValue="@peduarte" />
+              <Label htmlFor="url">URL</Label>
+              <Input
+                id="url"
+                name="url"
+                className="text-sm"
+                placeholder="https://mywebsite.com"
+              />
             </Field>
           </FieldGroup>
           <DialogFooter>
-            <DialogClose render={<Button variant="outline">Cancel</Button>} />
-            <Button type="submit">Save changes</Button>
+            <DialogClose
+              className={"cursor-pointer"}
+              render={<Button variant="outline">Cancel</Button>}
+            />
+            <Button className={"cursor-pointer"} type="submit">
+              Save link
+            </Button>
           </DialogFooter>
         </DialogContent>
       </form>
