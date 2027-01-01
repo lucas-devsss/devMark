@@ -38,7 +38,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col dark">
         <SidebarProvider>
           <AppSidebar />
-          <main className="flex-1 bg-neutral-100 dark:bg-neutral-900 ">
+          <main className="flex-1 bg-neutral-100 dark:bg-neutral-900 flex flex-col">
             <SidebarTrigger />
             {children}
           </main>
