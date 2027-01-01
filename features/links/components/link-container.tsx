@@ -7,19 +7,12 @@ import {
 } from "@/components/ui/card";
 import Image from "next/image";
 import { getLetterSvg } from "./svgLetter";
-import { prisma } from "@/lib/prisma";
+import type { LinkWithTags } from "../services/get-links";
+import { EmptyLinks } from "./empty-links";
 
-export default async function LinkContainer() {
-  const links = await prisma.links.findMany({
-    include: { link_tags: { include: { tags: true } } },
-  });
-
+export default function LinkContainer({ links }: { links: LinkWithTags[] }) {
   if (links.length === 0) {
-    return (
-      <div>
-        <p>you don&apos;t have links yet :(</p>
-      </div>
-    );
+    return <EmptyLinks />;
   }
 
   return (
